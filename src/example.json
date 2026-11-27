@@ -1,0 +1,346 @@
+{
+  "lfm": [
+    {
+      "raw": "Multiply 17 and 23 first.</think><tool_call>\n<function=calculator>\n<parameter=a>17</parameter>\n<parameter=b>23</parameter>\n<parameter=operator>*</parameter>\n</function>\n</tool_call><|im_end|>",
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "reasoning_content": "Multiply 17 and 23 first.",
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "calculator",
+              "arguments": {
+                "a": 17,
+                "b": 23,
+                "operator": "*"
+              }
+            }
+          }
+        ]
+      },
+      "spans": [
+        {
+          "field": "reasoning_content",
+          "start": 0,
+          "end": 25
+        },
+        {
+          "field": "tool_calls",
+          "start": 66,
+          "end": 169
+        }
+      ],
+      "results": [
+        {
+          "result": 391
+        }
+      ],
+      "casts": [
+        {
+          "callIndex": 0,
+          "key": "a",
+          "from": "17",
+          "to": "number"
+        },
+        {
+          "callIndex": 0,
+          "key": "b",
+          "from": "23",
+          "to": "number"
+        }
+      ],
+      "cutOff": false,
+      "done": true
+    },
+    {
+      "raw": "Now add 4 to 391.</think><tool_call>\n<function=calculator>\n<parameter=a>391</parameter>\n<parameter=b>4</parameter>\n<parameter=operator>+</parameter>\n</function>\n</tool_call><|im_end|>",
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "reasoning_content": "Now add 4 to 391.",
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "calculator",
+              "arguments": {
+                "a": 391,
+                "b": 4,
+                "operator": "+"
+              }
+            }
+          }
+        ]
+      },
+      "spans": [
+        {
+          "field": "reasoning_content",
+          "start": 0,
+          "end": 17
+        },
+        {
+          "field": "tool_calls",
+          "start": 58,
+          "end": 161
+        }
+      ],
+      "results": [
+        {
+          "result": 395
+        }
+      ],
+      "casts": [
+        {
+          "callIndex": 0,
+          "key": "a",
+          "from": "391",
+          "to": "number"
+        },
+        {
+          "callIndex": 0,
+          "key": "b",
+          "from": "4",
+          "to": "number"
+        }
+      ],
+      "cutOff": false,
+      "done": true
+    },
+    {
+      "raw": "The sum is 395.</think>17 × 23 + 4 = **395**.<|im_end|>",
+      "message": {
+        "role": "assistant",
+        "content": "17 × 23 + 4 = **395**.",
+        "reasoning_content": "The sum is 395."
+      },
+      "spans": [
+        {
+          "field": "reasoning_content",
+          "start": 0,
+          "end": 15
+        },
+        {
+          "field": "content",
+          "start": 23,
+          "end": 45
+        }
+      ],
+      "results": [],
+      "casts": [],
+      "cutOff": false,
+      "done": true
+    }
+  ],
+  "gemma": [
+    {
+      "raw": "<|channel>thought\nMultiplication comes before addition.<channel|><|tool_call>call:calculator{a:17,b:23,operator:<|\"|>*<|\"|>}<tool_call|><eos>",
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "reasoning_content": "Multiplication comes before addition.",
+        "tool_calls": [
+          {
+            "function": {
+              "arguments": {
+                "a": 17,
+                "b": 23,
+                "operator": "*"
+              },
+              "name": "calculator"
+            },
+            "type": "function"
+          }
+        ]
+      },
+      "spans": [
+        {
+          "field": "reasoning_content",
+          "start": 18,
+          "end": 55
+        },
+        {
+          "field": "tool_calls",
+          "start": 92,
+          "end": 124
+        }
+      ],
+      "results": [
+        {
+          "result": 391
+        }
+      ],
+      "casts": [],
+      "cutOff": false,
+      "done": true
+    },
+    {
+      "raw": "<|channel>thought\nNow add 4 to 391.<channel|><|tool_call>call:calculator{a:391,b:4,operator:<|\"|>+<|\"|>}<tool_call|><eos>",
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "reasoning_content": "Now add 4 to 391.",
+        "tool_calls": [
+          {
+            "function": {
+              "arguments": {
+                "a": 391,
+                "b": 4,
+                "operator": "+"
+              },
+              "name": "calculator"
+            },
+            "type": "function"
+          }
+        ]
+      },
+      "spans": [
+        {
+          "field": "reasoning_content",
+          "start": 18,
+          "end": 35
+        },
+        {
+          "field": "tool_calls",
+          "start": 72,
+          "end": 104
+        }
+      ],
+      "results": [
+        {
+          "result": 395
+        }
+      ],
+      "casts": [],
+      "cutOff": false,
+      "done": true
+    },
+    {
+      "raw": "Multiplying gives 391. Adding 4 gives **395**.<turn|>",
+      "message": {
+        "role": "assistant",
+        "content": "Multiplying gives 391. Adding 4 gives **395**."
+      },
+      "spans": [
+        {
+          "field": "content",
+          "start": 0,
+          "end": 46
+        }
+      ],
+      "results": [],
+      "casts": [],
+      "cutOff": false,
+      "done": true
+    }
+  ],
+  "qwen": [
+    {
+      "raw": "<think>\nMultiplication comes before addition.\n</think>\n\n<tool_call>\n{\"name\":\"calculator\",\"arguments\":{\"a\":17,\"b\":23,\"operator\":\"*\"}}\n</tool_call><|im_end|>",
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "reasoning_content": "Multiplication comes before addition.",
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "calculator",
+              "arguments": {
+                "a": 17,
+                "b": 23,
+                "operator": "*"
+              }
+            }
+          }
+        ]
+      },
+      "spans": [
+        {
+          "field": "reasoning_content",
+          "start": 7,
+          "end": 46
+        },
+        {
+          "field": "tool_calls",
+          "start": 67,
+          "end": 133
+        }
+      ],
+      "results": [
+        {
+          "result": 391
+        }
+      ],
+      "casts": [],
+      "cutOff": false,
+      "done": true
+    },
+    {
+      "raw": "<think>\nNow add 4 to 391.\n</think>\n\n<tool_call>\n{\"name\":\"calculator\",\"arguments\":{\"a\":391,\"b\":4,\"operator\":\"+\"}}\n</tool_call><|im_end|>",
+      "message": {
+        "role": "assistant",
+        "content": "",
+        "reasoning_content": "Now add 4 to 391.",
+        "tool_calls": [
+          {
+            "type": "function",
+            "function": {
+              "name": "calculator",
+              "arguments": {
+                "a": 391,
+                "b": 4,
+                "operator": "+"
+              }
+            }
+          }
+        ]
+      },
+      "spans": [
+        {
+          "field": "reasoning_content",
+          "start": 7,
+          "end": 26
+        },
+        {
+          "field": "tool_calls",
+          "start": 47,
+          "end": 113
+        }
+      ],
+      "results": [
+        {
+          "result": 395
+        }
+      ],
+      "casts": [],
+      "cutOff": false,
+      "done": true
+    },
+    {
+      "raw": "<think>\nBoth operations are done.\n</think>\n\nThe answer is **395**.<|im_end|>",
+      "message": {
+        "role": "assistant",
+        "content": "The answer is **395**.",
+        "reasoning_content": "Both operations are done."
+      },
+      "spans": [
+        {
+          "field": "reasoning_content",
+          "start": 7,
+          "end": 34
+        },
+        {
+          "field": "content",
+          "start": 42,
+          "end": 66
+        }
+      ],
+      "results": [],
+      "casts": [],
+      "cutOff": false,
+      "done": true
+    }
+  ]
+}

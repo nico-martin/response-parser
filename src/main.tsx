@@ -1,0 +1,9 @@
+import { createRoot } from "react-dom/client";
+import "@fontsource-variable/nunito/wght.css";
+import "@fontsource-variable/nunito-sans/wght.css";
+
+import App from "./App";
+import "./index.css";
+import "./inspector.css";
+
+createRoot(document.getElementById("root")!).render(<App />);

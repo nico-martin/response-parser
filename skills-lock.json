@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "skills": {
+    "react-spa": {
+      "source": "nico-martin/skills",
+      "commit": "97f5803974695e8bb285ce8ff01d8bd024b21ad2",
+      "sourceType": "github",
+      "skillPath": "react-spa/SKILL.md",
+      "computedHash": "e80586440d6ffb3a66ae0c3df0fd160288f36182dd3b6175eec35346b8b9726c"
+    },
+    "transformers-js": {
+      "source": "huggingface/skills",
+      "commit": "aafb3adfb80951cc90836cc6fd17bb345aa49eef",
+      "sourceType": "github",
+      "skillPath": "skills/transformers-js/SKILL.md",
+      "computedHash": "f553385521f08ecd3c46a0a6c6a4dd1047765fedc3ace249735f9f25f06fcdeb"
+    }
+  }
+}
